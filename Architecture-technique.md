@@ -19,8 +19,6 @@ Le projet cherche à respecter plusieurs principes :
 * tests pour sécuriser les comportements importants
 
 ## Controllers
-<img width="572" height="405" alt="Capture d&#39;écran 2026-05-11 150235" src="https://github.com/user-attachments/assets/19b24752-4c1c-4e30-9fd2-6c6d7f97fb5c" />
-
 Les controllers ont pour rôle de : 
 * recevoir la requête HTTP ;
 * vérifier les droits d'accès ;
