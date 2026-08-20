@@ -37,8 +37,6 @@ Chaque figure porte un **numéro** et un ordre d'affichage, un **coefficient** (
 | Club 2 Grand Prix | 22 | 5 | — | 27 |
 | Club 2 Libre | 10 | — | 5 | 15 |
 
-【Confirmer et compléter avec la requête ci-dessous, puis retirer cette note.】
-
 ```sql
 SELECT dt.libelle AS reprise, pf.section,
        count(*)                            AS figures,
@@ -122,4 +120,3 @@ Le protocole conserve, en plus du total calculé, le **total déclaré** et le *
 | `testUpdateEntryScoreAveragesJudgePercentages` | Moyenne des juges |
 | `testUpdateEntryScoreClearsAverageWhenAJudgeIsIncomplete` | Pas de moyenne si un juge est incomplet |
 
-> 【À ajouter : `testGrandPrixCompleteProtocolScores200OutOf300()` — 22 figures en coefficient 1, 5 notes d'ensemble en 1/1/2/2/2, assertion sur 200 et 66,667. Le chiffre du barème documenté ici se retrouverait alors dans la suite de tests.】
