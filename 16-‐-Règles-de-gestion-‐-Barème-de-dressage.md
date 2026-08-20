@@ -59,8 +59,6 @@ ORDER BY dt.libelle, pf.section;
 
 Une épreuve donne un protocole par juge, selon sa position sur la carrière.
 
-> 【Le juge en B est possible en dressage mais absent de `JUDGE_POSITION_CHOICES`. À ajouter, ou à ne pas mentionner dans les documents qui accompagnent le projet.】
-
 ## Calcul du résultat d'un protocole
 
 Implémenté dans `ProtocolAnalysisApplier::recalculate()`.
